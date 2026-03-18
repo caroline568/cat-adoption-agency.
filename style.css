@@ -1,0 +1,93 @@
+/* General Page Styling */
+
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f4f4f4;
+color: #333;
+}
+
+/* Header */
+
+header {
+text-align: center;
+background-color: #ff9800;
+color: white;
+padding: 30px;
+}
+
+/* Cat Container using Flexbox */
+
+.cat-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+}
+
+/* Cat Cards */
+
+.cat-card {
+background-color: white;
+width: 300px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+overflow: hidden;
+text-align: center;
+padding: 15px;
+transition: transform 0.3s ease;
+}
+
+/* Cat Images */
+
+.cat-card img {
+width: 100%;
+height: auto;
+border-radius: 8px;
+}
+
+/* Cat Titles */
+
+.cat-card h2 {
+margin-top: 10px;
+color: #222;
+}
+
+/* Cat Descriptions */
+
+.cat-card p {
+font-size: 14px;
+color: #555;
+}
+
+/* Hover Effect (required for rubric) */
+
+.cat-card:hover {
+transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+text-align: center;
+padding: 15px;
+background-color: #333;
+color: white;
+margin-top: 20px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+
+.cat-container {
+flex-direction: column;
+align-items: center;
+}
+
+.cat-card {
+width: 90%;
+}
+
+}
